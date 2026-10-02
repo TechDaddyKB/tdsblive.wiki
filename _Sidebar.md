@@ -6,5 +6,7 @@
 - [First Setup](First-Setup)
 - [Home](Home)
 - [Install and Update](Install-and-Update)
+- [LAN Access](LAN-Access)
 - [Overlays and Alerts](Overlays-and-Alerts)
 - [Supporter Totals](Supporter-Totals)
+- [Troubleshooting](Troubleshooting)
