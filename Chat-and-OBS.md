@@ -53,6 +53,13 @@ You can also use **Open streamer chat** in the editor to read chat in an ordinar
 web browser. The default address is
 `http://127.0.0.1:17474/chat/combined-chat`.
 
+These examples show the same made-up chat in each reading theme. The yellow bar
+identifies a test preview; it is not part of your ordinary live chat.
+
+![Streamer chat in dark mode, with four example messages and platform logos](images/streamer-chat-dark.png)
+
+![The same streamer chat in light mode](images/streamer-chat-light.png)
+
 ## Change the appearance
 
 1. Open **Chat appearance and filters** under **Combined Chat**.
@@ -64,6 +71,11 @@ web browser. The default address is
 Open views update automatically. If a change is not saved, it will not be kept.
 **Reload chat settings** loads the saved version again and discards your unsaved
 changes.
+
+![Combined Chat settings with the appearance and filters section open](images/chat-settings.png)
+
+The screenshot uses a temporary test address. Copy the address shown in your own
+editor rather than typing the screenshot's number.
 
 **Keep messages visible** keeps messages on screen until the message limit
 replaces older ones. If you turn it off, **Message duration (seconds)** controls
