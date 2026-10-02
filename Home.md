@@ -18,6 +18,9 @@ Keep TDSBLive running while you use its overlays in OBS.
 - [First setup](First-Setup): connect the services you use and review them before streaming.
 - [Chat and OBS](Chat-and-OBS): show chat on your stream and add a reading dock.
 - [Backup and recovery](Backup-and-Recovery): protect saved data and restore a checked copy.
+- [Overlays and alerts](Overlays-and-Alerts): build a layout and test it before adding it to OBS.
+- [Supporter totals](Supporter-Totals): understand periods, valuations and linked identities.
+- [Automation](Automation): configure and review speech and sound rules.
 
 The guide will walk through installation, first setup, everyday use, connections,
 overlays, alerts, supporter totals, automation, backup, updates and recovery.
