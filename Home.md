@@ -14,7 +14,9 @@ If you already have TDSBLive running, open the editor at
 [http://127.0.0.1:17474/editor](http://127.0.0.1:17474/editor).
 Keep TDSBLive running while you use its overlays in OBS.
 
+- [Install and update](Install-and-Update): choose an installer or ZIP, update safely and uninstall.
 - [Chat and OBS](Chat-and-OBS): show chat on your stream and add a reading dock.
+- [Backup and recovery](Backup-and-Recovery): protect saved data and restore a checked copy.
 
 The guide will walk through installation, first setup, everyday use, connections,
 overlays, alerts, supporter totals, automation, backup, updates and recovery.
