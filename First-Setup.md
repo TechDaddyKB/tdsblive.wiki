@@ -64,6 +64,19 @@ event when the WebSocket already supplies that event, or you may duplicate it.
 Real import and trigger execution were qualified with Streamer.bot 1.0.7;
 other versions still need their own compatibility checks.
 
+### Review action permissions
+
+Open **Bot integrations → Streamer.bot action permissions**, then choose **Load
+action permissions**. Select only the discovered actions you intend TDSBLive to
+run. Disabled actions cannot be newly selected. Remove old permissions for
+actions no longer available, then choose **Save action permissions** and restart.
+Saving permissions does not run an action or enable a rule.
+
+For Rumble custom triggers, check **Allow qualified live event forwarding to
+Streamer.bot** here and **Forward qualified Rumble events to Streamer.bot** in
+Rumble polling settings. Save both, restart and verify the trigger with an
+isolated probe before attaching production automation.
+
 ## 3. Connect Rumble
 
 1. Obtain your private Rumble Live API URL from your Rumble account.
