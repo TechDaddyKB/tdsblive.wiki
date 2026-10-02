@@ -15,6 +15,7 @@ If you already have TDSBLive running, open the editor at
 Keep TDSBLive running while you use its overlays in OBS.
 
 - [Install and update](Install-and-Update): choose an installer or ZIP, update safely and uninstall.
+- [First setup](First-Setup): connect the services you use and review them before streaming.
 - [Chat and OBS](Chat-and-OBS): show chat on your stream and add a reading dock.
 - [Backup and recovery](Backup-and-Recovery): protect saved data and restore a checked copy.
 

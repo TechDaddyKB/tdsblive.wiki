@@ -6,6 +6,8 @@
 A backup is a saved copy of your TDSBLive data. Keep one before updating the
 application or making a large change.
 
+![Backup and recovery controls](images/backup-recovery.png)
+
 ## Save a backup
 
 1. On the computer running TDSBLive, open the editor.
