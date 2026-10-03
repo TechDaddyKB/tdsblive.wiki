@@ -84,6 +84,6 @@ Use Pan canvas or middle-button dragging to move around a zoomed canvas.
 
 Add Event List for filtered recent activity. Goal Bar and Progress Bar can use a
 manual value or a supporter total in USD. Ledger bars use your financial period
-and filters; preview shows no production totals. See the online
-[advanced editor guide](https://github.com/TechDaddyKB/tdsblive/blob/main/docs/g11-advanced-editor.md)
+and filters; preview shows no production totals. See the
+[advanced editor and widgets guide](Advanced-Editor-and-Widgets)
 for full controls and limits. Custom-widget authoring belongs to the next milestone.

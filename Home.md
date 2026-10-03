@@ -15,6 +15,7 @@ Keep TDSBLive running while you use its overlays in OBS.
 - [Chat and OBS](Chat-and-OBS): show chat on your stream and add a reading dock.
 - [Backup and recovery](Backup-and-Recovery): protect saved data and restore a checked copy.
 - [Overlays and alerts](Overlays-and-Alerts): build a layout and test it before adding it to OBS.
+- [Advanced editor and widgets](Advanced-Editor-and-Widgets): group and arrange layers, use shortcuts, and configure Event List and Goal/Progress bars added in G11.
 - [Supporter totals](Supporter-Totals): understand periods, valuations and linked identities.
 - [Automation](Automation): configure and review speech and sound rules.
 - [LAN access](LAN-Access): optionally use another computer on your network.
@@ -49,6 +50,7 @@ Rumble Rant, Ko-fi donation and Twitch Bits delivery has not been verified.
 - [Project repository](https://github.com/TechDaddyKB/tdsblive)
 - [Implementation goals and current evidence](https://github.com/TechDaddyKB/tdsblive/blob/main/docs/implementation-plan.md)
 - [G10 release work](https://github.com/TechDaddyKB/tdsblive/pull/13)
+- [G11 advanced editor and built-in widgets](https://github.com/TechDaddyKB/tdsblive/pull/15)
 - [Developer architecture](https://github.com/TechDaddyKB/tdsblive/blob/main/docs/architecture.md)
 
 You do not need the developer documents for ordinary use. They describe how the

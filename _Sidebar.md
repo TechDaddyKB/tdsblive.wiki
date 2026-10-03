@@ -1,5 +1,6 @@
 ## User guide
 
+- [Advanced Editor and Widgets](Advanced-Editor-and-Widgets)
 - [Automation](Automation)
 - [Backup and Recovery](Backup-and-Recovery)
 - [Chat and OBS](Chat-and-OBS)
