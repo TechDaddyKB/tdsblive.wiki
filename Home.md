@@ -14,6 +14,7 @@ Keep TDSBLive running while you use its overlays in OBS.
 - [First setup](First-Setup): connect the services you use and review them before streaming.
 - [Chat and OBS](Chat-and-OBS): show chat on your stream and add a reading dock.
 - [Backup and recovery](Backup-and-Recovery): protect saved data and restore a checked copy.
+- [Custom widgets and portable packages](Custom-Widgets-and-Portable-Packages): write custom code, grant capabilities and share layouts safely.
 - [Overlays and alerts](Overlays-and-Alerts): build a layout and test it before adding it to OBS.
 - [Advanced editor and widgets](Advanced-Editor-and-Widgets): group and arrange layers, use shortcuts, and configure Event List and Goal/Progress bars added in G11.
 - [Supporter totals](Supporter-Totals): understand periods, valuations and linked identities.

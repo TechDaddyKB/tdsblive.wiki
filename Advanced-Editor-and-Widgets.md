@@ -121,8 +121,9 @@ reinstall and uninstall. Those checks do not replace testing your own streaming
 PC and OBS audio routing.
 
 Existing Alert Box, Combined Chat, donor widgets, Latest Supporter and media
-widgets remain available. Custom HTML/CSS/JS authoring, Monaco and portable
-custom-widget packages belong to G12.
+widgets remain available. Custom HTML/CSS/JS authoring, local Monaco editing and portable overlay/widget
+packages are delivered in G12. See [Custom widgets and portable packages](Custom-Widgets-and-Portable-Packages)
+for authoring, permissions, persistent state and import/export.
 
 See the [G11 implementation and acceptance evidence](https://github.com/TechDaddyKB/tdsblive/blob/main/docs/implementation-plan.md#g11)
 and [developer capability reference](https://github.com/TechDaddyKB/tdsblive/blob/main/docs/g11-advanced-editor.md).

@@ -78,3 +78,11 @@ Keep credentials, Rumble URLs, private viewing links, raw chat captures and
 backup archives out of public issues. Review diagnostic material before sharing.
 Use made-up examples when possible. Report problems through the
 [project issue tracker](https://github.com/TechDaddyKB/tdsblive/issues).
+
+## Custom widgets and portable packages
+
+Check subscriptions and explicit permissions, declared media assets, preview audio
+and the separate preview/production stores. Imported widgets start with all
+custom permissions disabled and fresh identities. See the [G12 troubleshooting
+steps](Custom-Widgets-and-Portable-Packages#common-problems) for blocked events,
+networking, storage, JavaScript and package import/export.

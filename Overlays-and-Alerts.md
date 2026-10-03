@@ -86,4 +86,12 @@ Add Event List for filtered recent activity. Goal Bar and Progress Bar can use a
 manual value or a supporter total in USD. Ledger bars use your financial period
 and filters; preview shows no production totals. See the
 [advanced editor and widgets guide](Advanced-Editor-and-Widgets)
-for full controls and limits. Custom-widget authoring belongs to the next milestone.
+for full controls and limits. Custom-widget authoring and portable packages are available in builds containing G12; see [Custom widgets and portable packages](Custom-Widgets-and-Portable-Packages).
+
+## Custom code widgets
+
+Choose **Add custom** to edit HTML, CSS, JavaScript and Settings JSON in the local Monaco editor. Custom code runs with a virtual DOM in an isolated worker inside its sandboxed iframe. Use `document.getElementById`, DOM text/HTML updates and `SBX.on` for canonical or arbitrary available events. Browser navigation, parent access and real browser Window APIs are unavailable.
+
+Permissions default off. Enable chat, financial, redacted raw data, persistent storage, media/audio or exact HTTPS network domains only after reviewing the code. Silent preview suppresses custom media/audio as well. Declared media assets use asset IDs in `src`; CSS can use `sbx-asset:ASSET_ID`. The full API, schema and limits are in the [custom-widget guide](Custom-Widgets-and-Portable-Packages).
+
+**Export overlay** and **Export selected widget** download portable `.sbxoverlay` and `.sbxwidget` ZIPs. **Import portable package** creates a new overlay or adds a widget to the selected overlay, remaps identities and disables custom permissions for review. Widget state and access tokens are excluded. Full backup/restore retains custom code and state.
