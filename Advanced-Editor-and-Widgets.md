@@ -1,129 +1,45 @@
 # Advanced editor and widgets
 
-G11 adds grouped canvas editing, Event List, Goal Bar and Progress Bar. These
-features are merged into the project through [PR #15](https://github.com/TechDaddyKB/tdsblive/pull/15).
-Use a build containing that change; an older MVP package may not include them.
-Local HTTP remains supported without a certificate.
+**Version requirement:** this chapter describes G11 additions in newer builds. The published v0.1.0 MVP predates these controls. Read [Before you begin](Before-You-Begin) if a button is missing.
 
-## Select and group layers
+Start with [a basic overlay](Overlays-and-Alerts). This chapter helps when you have several items to arrange, or want an event list or goal display. No custom code is needed for these built-in widgets.
 
-1. Open **Visual Overlay Editor** and select your overlay.
-2. Select a layer on the canvas or in **Layers**. Shift/Ctrl-click to add or
-   remove layers from the selection, or press Ctrl+A to select all.
-3. Use **Group selection** to make the selected layers act together.
-4. Move, rotate or resize the selection. Group resizing scales member sizes
-   and their relative positions. Rotation uses the selection's center.
-5. Use **Ungroup selection** when you want to edit the members separately.
+## Select and move several items
 
-Selecting one group member selects its whole group. Groups are flat: regrouping
-merges selected groups rather than creating nested groups. Canvas groups are
-separate from alert queue groups.
+Choose items on the canvas or in **Layers**. Ctrl-click or Shift-click adds items to a selection. Group selected items when you want them to move together; grouping is flat rather than groups inside groups.
 
-## Arrange a layout
+Try the change on a small selection, then check the result. **Undo** and **Redo** help you recover an unwanted editing step. Save the result you intend to keep.
 
-Use the controls above the canvas to align, distribute, rotate, resize, lock,
-hide and change the order of selected layers. Alignment treats a group as one
-unit and preserves the spacing between its members. One selected unit aligns
-against the canvas; several align against their shared bounds. Distribution
-requires at least three independent layers or groups.
+Common shortcuts are Ctrl+A to select all, Ctrl+C and Ctrl+V to copy and paste, Ctrl+D to duplicate, Ctrl+G to group, and Ctrl+Shift+G to ungroup. Arrow keys move by one pixel; Shift with an arrow moves by ten. Delete removes the selected items. Use Undo if you remove the wrong item.
 
-Front/back controls change which layer appears over another. A hidden layer
-does not render. A locked selection cannot move, rotate, resize, regroup,
-delete or change its order; unlock it with the selection lock control first.
-Operations that would exceed the supported canvas geometry are rejected.
+## Line things up
 
-Grid visibility and 10-pixel snapping have separate controls. Zoom ranges from
-10% to 200%. Turn on **Pan canvas**, or drag with the middle mouse button, to
-scroll the viewport. Panning and zooming do not change overlay positions.
+Use alignment controls to put selected items along the same edge or center. Distribution spreads the spaces between three or more selected items evenly.
 
-## Keyboard shortcuts
+The grid uses ten-pixel spacing. Showing the grid and snapping to the grid are separate choices: seeing grid lines does not necessarily make items snap. Turn snapping on if you want that behavior.
 
-Shortcuts apply while working with the canvas, rather than typing in a field.
+Zoom changes how large the canvas looks while editing; it does not change the final overlay dimensions. Zoom ranges from 10% to 200%. Use middle-mouse panning to move your view of the canvas.
 
-| Shortcut | Action |
-|---|---|
-| Ctrl+A | Select all layers |
-| Ctrl+C / Ctrl+V | Copy / paste using the editor's local clipboard |
-| Ctrl+D | Duplicate selection |
-| Ctrl+G / Ctrl+Shift+G | Group / ungroup selection |
-| Arrow keys | Move selection one pixel |
-| Shift+arrow keys | Move selection ten pixels |
-| Delete | Delete unlocked selection |
-| Ctrl+Z | Undo |
-| Ctrl+Shift+Z or Ctrl+Y | Redo |
+## Show recent events with Event List
 
-Copied groups receive independent IDs, so editing a copy does not change its
-original. A canvas is limited to 100 widgets; a paste exceeding that limit is
-rejected.
+Add an **Event List** widget, then choose the sources and event types it should include. A short list is easier for viewers to read than a long history.
 
-## Event List
+It shows recent items from the retained event history rather than promising a full platform archive. The recent list is capped at 100 entries and retained history at 500. Templates format the displayed information, with inserted values escaped rather than treated as arbitrary HTML.
 
-Add **Event List**, then select it to configure its properties:
+Test with a safe example and confirm that the chosen filters include it. If an event is missing, check the filters and source connection before changing the template.
 
-- Choose event types and platforms, and optionally ignore specified users.
-  An empty platform selection includes all platforms; `*` includes all event types.
-- Set the number of entries, newest/oldest order, display duration and font.
-- Set a text template using `{user}`, `{type}`, `{platform}` and `{message}`.
-  Templates display escaped text, so they do not execute HTML or JavaScript.
+## Show progress with Goal
 
-Event List displays up to 100 entries. The runtime and reconnect history are
-bounded to the newest 500 events. An older matching event outside that window
-will not reappear after reconnect. Repeated event IDs are deduplicated, and
-transient entries expire using their received timestamp.
+A **Goal** widget displays progress toward a target. Choose either a manual amount or the appropriate ledger source and currency.
 
-Live history includes only events matching visible Event List widgets. Preview
-events are temporary, do not enter live history and do not replay alerts. Use
-the isolated preview workflow in [Overlays and alerts](Overlays-and-Alerts) to
-test a layout.
+For a manual example, set the current amount to 25 and the target to 50. The expected progress is 50%. For a USD ledger example, 12.50 toward 100.00 gives 12.5%.
 
-## Goal Bar and Progress Bar
+The progress bar stops filling at 100%, while the amount text can still show that the goal was exceeded. This avoids drawing a bar beyond its intended space. A ledger goal remains subject to the totals' date, currency and estimate rules.
 
-Both bar types support the same settings:
+## Save and verify
 
-1. Add **Goal Bar** or **Progress Bar**, then select it.
-2. Choose a manual value or a supporter ledger total in USD.
-3. Set the target, label, colors and horizontal/vertical orientation.
-4. Choose whether to show the value and percentage, then save.
+Check autosave status or use **Save now**, then inspect the live page in OBS. Revisions help recover earlier layouts, but make a full [backup](Backup-and-Recovery) before major changes.
 
-For example, a manual value of 25 with a target of 50 displays 50%. A ledger
-total of $12.50 against a $100 target displays 12.5%. Fill stops at 100%, while
-the displayed value can show an amount above the target.
+The editor supports up to 100 widgets in an overlay. Staying within that limit does not prove a complex media-heavy layout will run comfortably on every computer. Check your actual streaming setup.
 
-Ledger bars use the existing financial period, platform, support-kind and
-minimum-supporter filters. Unvalued and gated amounts are excluded; estimate
-warnings remain visible. Review [Supporter totals](Supporter-Totals) when a
-value differs from your expectation. Preview does not read production totals.
-
-## Settings, saving and recovery
-
-The new widget properties use typed text, numeric, slider, checkbox, choice,
-color, font, asset, duration and grouped controls. Event/action/user choices
-depend on the caller's available integrations. Previously configured IDs remain
-visible when an integration is disconnected. Settings buttons do not
-automatically dispatch live actions.
-
-Changes use the existing autosave, version conflict and revision history flow.
-Check **Editor save status** and use **Save now** before closing. Undo/redo
-handles committed editing operations. Groups, transforms and advanced widget
-settings are saved and included in [backup and recovery](Backup-and-Recovery).
-
-## OBS and current scope
-
-Use **Copy OBS URL** and match the Browser Source size to your canvas. All
-widgets share one reconnecting connection, and the runtime excludes editor and
-settings UI code. Invisible widgets do not subscribe. Overlay-scoped access
-does not expose privileged event history or raw/monetary event payloads.
-
-G11 qualification included actual OBS transparent rendering, video, live
-updates, host reconnect, backup restore and operator-confirmed audible tones.
-Native Windows CI separately verified the portable and installed EXE, recovery,
-reinstall and uninstall. Those checks do not replace testing your own streaming
-PC and OBS audio routing.
-
-Existing Alert Box, Combined Chat, donor widgets, Latest Supporter and media
-widgets remain available. Custom HTML/CSS/JS authoring, local Monaco editing and portable overlay/widget
-packages are delivered in G12. See [Custom widgets and portable packages](Custom-Widgets-and-Portable-Packages)
-for authoring, permissions, persistent state and import/export.
-
-See the [G11 implementation and acceptance evidence](https://github.com/TechDaddyKB/tdsblive/blob/main/docs/implementation-plan.md#g11)
-and [developer capability reference](https://github.com/TechDaddyKB/tdsblive/blob/main/docs/g11-advanced-editor.md).
+Next: [Custom widgets and portable packages](Custom-Widgets-and-Portable-Packages), or [Everyday use](Everyday-Use).

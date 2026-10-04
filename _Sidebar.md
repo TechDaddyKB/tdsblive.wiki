@@ -1,14 +1,38 @@
-## User guide
+## TDSBLive user guide
 
-- [Advanced Editor and Widgets](Advanced-Editor-and-Widgets)
-- [Automation](Automation)
-- [Backup and Recovery](Backup-and-Recovery)
-- [Chat and OBS](Chat-and-OBS)
-- [First Setup](First-Setup)
-- [Custom Widgets and Portable Packages](Custom-Widgets-and-Portable-Packages)
-- [Home](Home)
-- [Install and Update](Install-and-Update)
-- [LAN Access](LAN-Access)
-- [Overlays and Alerts](Overlays-and-Alerts)
-- [Supporter Totals](Supporter-Totals)
+### Start here
+
+- [Welcome and reading order](Home)
+- [Before you begin](Before-You-Begin)
+
+### Install or update
+
+- [Choose, update or remove](Install-and-Update)
+- [Windows installation](Install-on-Windows)
+- [Linux with Wine / Bottles](Install-on-Linux-Wine)
+- [Linux with Proton / UMU](Install-on-Linux-Proton)
+
+### Your first working setup
+
+- [Connect your services](First-Setup)
+- [See chat in OBS](Chat-and-OBS)
+- [Create overlays and alerts](Overlays-and-Alerts)
+
+### Everyday use
+
+- [Stream checklist](Everyday-Use)
+- [Understand supporter totals](Supporter-Totals)
+- [Speech and sound rules](Automation)
+
+### Protect your setup and get help
+
+- [Back up and recover](Backup-and-Recovery)
+- [Optional network access](LAN-Access)
 - [Troubleshooting](Troubleshooting)
+- [Plain-language glossary](Glossary)
+
+### Optional advanced features
+
+- [Advanced layout and widgets](Advanced-Editor-and-Widgets)
+- [Custom widgets and sharing](Custom-Widgets-and-Portable-Packages)
+- [Local compatibility](Local-StreamElements-Compatibility)
