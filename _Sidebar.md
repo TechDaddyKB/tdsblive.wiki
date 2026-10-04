@@ -17,6 +17,7 @@
 - [Connect your services](First-Setup)
 - [See chat in OBS](Chat-and-OBS)
 - [Create overlays and alerts](Overlays-and-Alerts)
+- [Adaptive editor and guided alerts](Adaptive-Editor-and-Guided-Alerts)
 
 ### Everyday use
 
