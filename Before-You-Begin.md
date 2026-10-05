@@ -18,7 +18,15 @@ You can think of the arrangement as a short journey: your connected service rece
 
 Download the version you want from [GitHub Releases](https://github.com/TechDaddyKB/tdsblive/releases). Choose the application installer or ZIP, and read that version's release notes.
 
-**TDSBLive 1.0** includes the adaptive workspace, guided triggers and conditional alert designs, advanced arrangement controls, custom widgets and portable packages, and limited local StreamElements compatibility. These chapters describe that interface. The earlier **v0.1.0 MVP** has basic chat, overlays, totals, automation and recovery; it predates those additions.
+**v1.0.1** includes the adaptive workspace, guided triggers and conditional alert
+designs, advanced arrangement, custom widgets, portable packages, limited local
+StreamElements compatibility and Windows/native Linux tray controls. There is
+no separate published v1.0.0 download to find.
+
+The older **v0.1.0 MVP** has basic chat, overlays, totals, automation and recovery.
+It predates the newer interface in these chapters. Use 1.0.1 to follow the current
+guide, or use the guide bundled with your older version. The
+[tray guide](Tray-and-Desktop-Controls) explains how to find and stop the app.
 
 The guide bundled with your download belongs to that build. The online wiki can contain newer instructions. If a control is missing, check your version before changing your saved setup.
 

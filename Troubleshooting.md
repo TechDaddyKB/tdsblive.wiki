@@ -12,6 +12,30 @@ Work through the section that matches what you see. Change one thing at a time, 
 
 A local HTTP page does not need an HTTPS certificate. Changing the address to HTTPS is not a fix for an application that has not started.
 
+## I cannot find the tray icon or stop the app
+
+The tray is part of 1.0.1; earlier downloads do not have it. Check
+your version before looking for a missing feature.
+
+On Windows, look near the clock and open the small up arrow for hidden icons.
+The blue **T** menu offers **Open editor**, **Restart** and **Quit**. If you see
+**TDSBLive is running** in a small window, use its matching buttons instead.
+Closing that window hides the controls and keeps the app running.
+
+If the icon disappears but the editor still works, save your edits and use the
+editor's **Restart TDSBLive** or **Quit TDSBLive** control in **Backup and
+recovery**. A desktop-control failure does not mean the backend has stopped.
+If the editor also stops responding, read any startup message before opening
+the app again. The tray does not automatically restart a crashed backend.
+
+For **Restart** or **Quit**, read the confirmation and choose the matching
+button to proceed. The confirmation starts on **Cancel**; pressing Enter at
+that point cancels. Escape or the window's close button also keeps the app
+running. Save your browser edits before proceeding.
+
+See [the illustrated tray guide](Tray-and-Desktop-Controls) for screenshots
+and current Linux qualification limits.
+
 ## The EXE will not launch
 
 On Windows, confirm that you downloaded the application rather than Source code, and extracted the complete ZIP. The EXE needs its neighboring files. Try a local writable folder rather than a cloud-synced location.
@@ -60,11 +84,14 @@ For speech, verify that your chosen voice alias works in Speaker.bot and that th
 
 Check the selected period, stream start time, financial time zone and currency. Check whether an amount is exact, estimated or unknown.
 
-A USD threshold in minor units uses cents: 500 means $5.00. Bits use their event quantity. Read [Supporter totals](Supporter-Totals) and [Automation](Automation) before changing values.
+In 1.0.1, money fields accept ordinary amounts: USD `5.00` means five dollars.
+Bits use their event quantity. An older raw minor-unit field uses cents instead;
+check the guide bundled with that version. Read [Supporter totals](Supporter-Totals)
+and [Automation](Automation) before changing values.
 
 ## An advanced button is missing
 
-Check your version first. The earlier v0.1.0 MVP predates the TDSBLive 1.0 adaptive editor, custom-widget packages and local compatibility features. See [Before you begin](Before-You-Begin). A missing newer control is not a reason to erase your current setup.
+Check your version first. The earlier v0.1.0 MVP predates the TDSBLive 1.0.1 adaptive editor, custom-widget packages and local compatibility features. See [Before you begin](Before-You-Begin). A missing newer control is not a reason to erase your current setup.
 
 ## A custom widget is blank or stops
 
@@ -83,6 +110,11 @@ That can be expected: restored integrations and rules return to safe states, sec
 Live compatibility checks have exceeded CPU targets. Watch load during a local rehearsal, including OBS and the bots you use. Test a smaller layout, fewer active custom widgets or less media, then compare the actual result.
 
 Do not assume a green Windows CI run proves performance on your Linux streaming computer. Keep the working runner version while trying changes separately.
+
+The native Linux tray adds memory overhead. If KDE's panel closes without showing
+fallback controls, use the editor's **Backup and recovery** controls. These
+[accepted issues](https://github.com/TechDaddyKB/tdsblive/blob/main/docs/known-issues.md)
+remain open for future investigation.
 
 ## Ask for help with useful, private-safe information
 

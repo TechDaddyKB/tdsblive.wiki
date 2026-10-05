@@ -22,6 +22,7 @@
 ### Everyday use
 
 - [Stream checklist](Everyday-Use)
+- [Find the app and quit](Tray-and-Desktop-Controls)
 - [Understand supporter totals](Supporter-Totals)
 - [Speech and sound rules](Automation)
 
